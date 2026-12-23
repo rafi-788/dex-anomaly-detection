@@ -1,0 +1,33 @@
+# Data manipulation
+pandas
+numpy
+
+# Database
+sqlalchemy
+psycopg2-binary
+
+# Visualisation
+matplotlib
+seaborn
+
+# Machine learning
+scikit-learn
+scipy
+
+# Jupyter
+jupyterlab
+ipykernel
+
+# API
+fastapi
+uvicorn[standard]
+
+# Validation
+pydantic
+
+# Testing
+pytest
+httpx
+
+# Environment configuration
+python-dotenv
